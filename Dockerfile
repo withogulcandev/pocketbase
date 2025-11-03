@@ -9,8 +9,6 @@ RUN unzip /tmp/pb.zip -d /pb/ && rm /tmp/pb.zip
 
 WORKDIR /pb
 
-VOLUME /pb/pb_data
-
 EXPOSE 8080
 
 CMD ["/bin/sh", "-c", "/pb/pocketbase serve --http=0.0.0.0:${PORT:-8080}"]
